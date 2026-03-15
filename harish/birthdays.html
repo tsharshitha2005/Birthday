@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Another Year, Another Wish</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+      .container { width: min(96%, 900px); margin: 0 auto; padding: 20px; }
+      .gallery { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 20px; justify-items: center; }
+      .photo-box { width: 100%; max-width: 360px; }
+      .photo-box img { width: 100%; height: auto; max-height: 320px; object-fit: cover; border-radius: 18px; }
+      .final-text { text-align: left; margin: 18px auto; max-width: 720px; background: rgba(255,255,255,0.2); padding: 16px; border-radius: 14px; }
+      .btn { margin-top: 16px; display: inline-block; }
+      @media (max-width: 750px) { .photo-box img { max-height: 240px; } .final-text{padding:12px;} }
+    </style>
+</head>
+<body>
+
+<!-- Background Video -->
+<video id="bgVideo" autoplay muted loop playsinline class="bg-video">
+    <source src="Recording 2026-02-24 143001.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<!-- Sound Button -->
+<button class="sound-btn" onclick="enableSound()">
+    Tap to Hear the Moment 🎵
+</button>
+
+<div class="container">
+
+    <div class="gallery">
+
+        <div class="photo-box">
+            <img src="Screenshot 2026-02-24 151745.png">
+            <p>2021 — Happy Birthday Maga (Diploma first year, I guess)</p>
+        </div>
+
+        <div class="photo-box">
+            <img src="IMG_20220326_211158.jpg">
+            <p>2022 — Happy Birthday Magane</p>
+        </div>
+
+        <div class="photo-box">
+            <img src="IMG_20230320_000411.jpg">
+            <p>2023 — Happy Birthday Harsha...</p>
+            <p><em>(Nee helidde — yavaglu akka nan bday ge, naa akkan bday ge night cake cut madstivi anta)</em></p>
+        </div>
+
+        <div class="photo-box">
+            <img src="Screenshot 2026-02-24 133218.png">
+            <p>2024—Happy Birthday Topper Harish BP</p>
+        </div>
+
+        <div class="photo-box">
+            <img src="Screenshot_20250321_000159.jpg">
+            <p>2025 — Happy Birthday Harish</p>
+            <p><strong>The most special birthday — as you said.</strong></p>
+        </div>
+
+        <div class="photo-box">
+            <h2>2026 — Loading...</h2>
+            <p>ಹುಟ್ಟು ಹಬ್ಬದ ಶುಭಾಶಯಗಳು ❤️</p>
+        </div>
+
+    </div>
+
+    <div class="final-text">
+        <p>
+        ಒಮ್ಮೆ ಜೀವನದ ಭಾರವನ್ನು ಅರಿಯದೇ
+ಹಬ್ಬದಂತೆ ಹುಟ್ಟುಹಬ್ಬವನ್ನು ಆಚರಿಸಿದ ಆ ಹುಡುಗ…
+
+ಇಂದು ಜೀವನದ ಹೊಣೆಗಾರಿಕೆಗಳನ್ನು
+ನಿಶ್ಶಬ್ದ ಧೈರ್ಯದಿಂದ ಹೊತ್ತು ಸಾಗುತ್ತಿರುವ
+ಒಬ್ಬ ಪುರುಷನಾಗಿ ಬೆಳೆದಿದ್ದಾನೆ.
+
+ಪ್ರತಿ ವರ್ಷವೂ ಬೇರೆಯದೇ ಆಗಿತ್ತು,
+ಪ್ರತಿ ವರ್ಷವೂ ನಿನ್ನನ್ನು ಇನ್ನಷ್ಟು ಆಳವಾಗಿ,
+ಇನ್ನಷ್ಟು ಬಲವಾಗಿ ರೂಪಿಸಿತು.
+
+ಇಂದು ನೀನು ಮತ್ತೊಂದು ಹೊಸ ಅಧ್ಯಾಯಕ್ಕೆ ಕಾಲಿಟ್ಟಾಗ,
+ಮುಂದೆ ಬರಲಿರುವ ಎಲ್ಲಾ ಹುಟ್ಟುಹಬ್ಬಗಳಲ್ಲೂ
+ನಿನ್ನ ಜೊತೆಗೆ ನಡೆಯುವ ಅವಕಾಶ
+ನನಗೆ ಸಿಗಲಿ ಎಂದು ಹಾರೈಸುತ್ತೇನೆ.
+
+        </p>
+
+        <p>
+ಜೀವನ ನಮ್ಮನ್ನು ಎಲ್ಲಿಗೆ ಕರೆದೊಯ್ದರೂ,
+ನನ್ನೊಳಗಿನ ಒಂದು ಭಾಗ
+ಯಾವಾಗಲೂ ನಿನ್ನಿಗಾಗಿ
+ನಿಶ್ಶಬ್ದವಾಗಿ ಹರ್ಷಿಸುತ್ತಲೇ ಇರುತ್ತದೆ. 🤍
+        </p>
+    </div>
+
+    <a href="moments.html" class="btn">Next Chapter</a>
+
+</div>
+
+<script>
+function enableSound() {
+    const video = document.getElementById("bgVideo");
+    video.muted = false;
+    video.volume = 1;
+}
+</script>
+
+</body>
+</html>
